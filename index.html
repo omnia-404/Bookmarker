@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./images/favico.png" type="image/x-icon">
+  <title>Bookmark</title>
+  <!-- fontAwesome -->
+  <link rel="stylesheet" href="./CSS/all.min.css">
+  <!-- Bootstrap  -->
+  <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <!-- Sweetalert -->
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.min.css" rel="stylesheet">
+  <!-- Style -->
+  <link rel="stylesheet" href="./CSS/Style.css">
+</head>
+
+<body>
+  <div class="container ">
+    <div class="row ">
+      <h1 class="text-center my-3 ">Bookmarker</h1>
+      <div class="col-12 my-5 bookmark ">
+        <h2 class="my-4 text-center"><i class="fa-solid fa-bookmark "></i> Bookmark your favorite sites<i
+            class=" fa-solid fa-bookmark "></i></h2>
+        <label class="fs-6 fw-bold my-2" for="bookmarkName"><i class="fa-solid fa-book-bookmark"></i> Site Name </label>
+        <input oninput="validateInputs(this)" id="bookmarkName" type="text" placeholder="Bookmark Name"
+          class="form-control w-100 p-2">
+        <label class="fs-6 fw-bold mt-3 mb-2" for="webUrl"><i class="fa-solid fa-link"></i> Site URL </label>
+        <input oninput="validateInputs(this)" id="webUrl" type="text" placeholder="Website URL"
+          class="form-control w-100 p-2">
+        <div class="btn-pose mx-auto text-center">
+          <button onclick="addWebsite()" class="my-4  py-2 px-5 rounded-2  " id="submitBtn"> Submit </button>
+        </div>
+      </div>
+    </div>
+    <table class="w-100 bg-white">
+      <thead class="text-center ">
+        <tr>
+          <td class="py-2 fw-bold">Index</td>
+          <td class="fw-bold col-3">Website Name</td>
+          <td class="fw-bold">Visit</td>
+          <td class="fw-bold">Delete</td>
+        </tr>
+      </thead>
+      <tbody id="webdata" class="text-center">
+
+      </tbody>
+    </table>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.all.min.js"></script>
+  <script src="./JS/bootstrap.bundle.min.js"></script>
+  <script src="./JS/index.js"></script>
+</body>
+
+</html>

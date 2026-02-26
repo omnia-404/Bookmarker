@@ -1,0 +1,106 @@
+body{
+    background-color: #F7ECDE;
+    padding: 48px 0;
+}
+body::selection{
+    color: #352E28;
+    background-color: #FEC260;
+}
+ h1{
+      font-family: "Pacifico", cursive;
+      font-size: 3.125rem;
+      color: #352E28;
+      position: relative;
+
+}
+h1::before{
+    content: " ";
+    height: 30%;
+    width: 20%;
+    background-color: #FEC260;
+    position: absolute;
+    top:65%;
+    left: 40%;
+    bottom: 0%;
+    z-index: -1;
+    transition: all .3s;
+}
+h1:hover::before{
+    height: 65%;
+    top:30%;
+    bottom:0%;
+
+}
+h2{
+    background: linear-gradient(200deg,#3EA55B,#B3AC49);
+    background-clip: text;
+    color: transparent;
+    font-size: 25px;
+    font-weight: 700;
+}
+.bookmark{
+    border-top: 2px dotted black;
+    border-bottom: 2px dotted black;
+}
+#submitBtn{
+    color: white;
+    background-color: #D1512D;
+    border: transparent;
+}
+.btn-clr{
+    background-color: #9eb23b;
+}
+.btn-clr:hover{
+    background-color: #6e8018;
+}
+
+tr{
+    border-bottom:1px solid #CAC9CC ;
+    padding: 10px 0;
+}
+.btn-clr-red{
+    background-color: #eb1d36;
+}
+.btn-clr-red:hover{
+    background-color: #ba081d;
+}
+/*~ Alert  */
+ .my-popup{
+    /* width: 500px; */
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .my-popup p{
+    font-size: 1.3125rem;
+    font-weight: 600;
+  }
+  li{
+    font-size: 1.125rem;
+  }
+  .red-arrow{
+    color: #C14120;
+  }
+  .red-ico{
+    color:#F15F5D;
+  }
+  .yellow-ico{
+    color:#FEBE2E
+ ;
+  }
+  .green-ico{
+    color: #4DB748;
+  }
+.popup-body{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+}
+input.form-control:focus{
+    box-shadow: 0 0 0 0.25rem rgba(254, 194, 96,.7)  ;
+    border-color:#D99C39 ;
+}
